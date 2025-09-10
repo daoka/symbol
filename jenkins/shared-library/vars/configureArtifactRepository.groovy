@@ -57,6 +57,7 @@ void configureNpm(Map info) {
 		npmrcContent += "\n//${hostNamePath}:_auth=${userNamePasswordEncoding}"
 	}
 
+    println("npmrc - ${npmrcContent}")
 	writeFile(file: '.npmrc', text: npmrcContent)
 }
 
