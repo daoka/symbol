@@ -9,7 +9,9 @@ void call(String environment, Boolean isPublicGitHubRepo) {
 
 		if ('javascript' == environment && fileExists('package-lock.json')) {
 			// remove package-lock.json file since the hashes will not match private repository
+            sh('ls -la')
 			sh('rm -f package-lock.json')
+            sh('ls -la')
 		}
 	}
 }

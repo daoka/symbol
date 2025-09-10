@@ -159,9 +159,11 @@ void call(Closure body) {
 						steps {
 							script {
 								helper.runStepRelativeToPackageRoot packageRootPath, {
+                                    sh('ls -la')
 									githubHelper.executeGitAuthenticatedCommand {
 										setupBuild(env.LINT_SETUP_SCRIPT_FILEPATH)
 									}
+                                    sh('ls -la')
 								}
 							}
 						}
